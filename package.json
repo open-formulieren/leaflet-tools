@@ -1,6 +1,6 @@
 {
   "name": "@open-formulieren/leaflet-tools",
-  "version": "1.0.0",
+  "version": "1.0.1-beta.0",
   "description": "Shared utilities for Leaflet maps and Dutch (NL) geo standards",
   "main": "./lib/index.js",
   "module": "./lib/index.js",
